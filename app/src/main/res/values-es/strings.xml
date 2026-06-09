@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">York DLC</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="username">Usuario</string>
+    <string name="display_name">Nombre visible</string>
+    <string name="password">Contraseña</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="no_account">¿No tienes cuenta? Regístrate</string>
+    <string name="have_account">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="restaurants">Restaurantes</string>
+    <string name="my_meals">Mis comidas</string>
+    <string name="profile">Perfil</string>
+    <string name="record_meal">Registrar comida</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="save">Guardar</string>
+    <string name="notes_hint">Alguna nota sobre esta visita…</string>
+    <string name="flavour_score">Puntuación de sabor</string>
+    <string name="no_meals">Aún no hay comidas registradas.</string>
+    <string name="no_restaurants">No hay restaurantes disponibles.</string>
+    <string name="average_score">Puntuación media</string>
+    <string name="meal_confirmed">¡Comida registrada!</string>
+    <string name="back_to_restaurants">Volver a restaurantes</string>
+    <string name="view_all_meals">Ver todas mis comidas</string>
+    <string name="cuisine">Cocina</string>
+    <string name="address">Dirección</string>
+    <string name="menu">Menú</string>
+    <string name="previous_visits">Tus visitas anteriores</string>
+    <string name="score_format">Puntuación: %1$.1f / 5</string>
+    <string name="price_format">£%1$.2f</string>
+    <string name="date_format">dd MMM yyyy</string>
+    <string name="field_required">Este campo es obligatorio</string>
+    <string name="passwords_mismatch">Las contraseñas no coinciden</string>
+    <string name="restaurant_image">Foto del restaurante</string>
+    <string name="food_image">Foto del plato</string>
+</resources>

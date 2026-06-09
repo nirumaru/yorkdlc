@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <!-- Auth -->
+    <fragment android:id="@+id/loginFragment"
+        android:name="com.example.yorkdlc.ui.auth.LoginFragment"
+        android:label="Login">
+        <action android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment" />
+        <action android:id="@+id/action_login_to_restaurants"
+            app:destination="@id/restaurantListFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment android:id="@+id/registerFragment"
+        android:name="com.example.yorkdlc.ui.auth.RegisterFragment"
+        android:label="Register">
+        <action android:id="@+id/action_register_to_restaurants"
+            app:destination="@id/restaurantListFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Main: Restaurants -->
+    <fragment android:id="@+id/restaurantListFragment"
+        android:name="com.example.yorkdlc.ui.restaurant.RestaurantListFragment"
+        android:label="@string/restaurants">
+        <action android:id="@+id/action_list_to_detail"
+            app:destination="@id/restaurantDetailFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/restaurantDetailFragment"
+        android:name="com.example.yorkdlc.ui.restaurant.RestaurantDetailFragment"
+        android:label="Restaurant">
+        <argument android:name="restaurantId"
+            app:argType="long" />
+        <action android:id="@+id/action_detail_to_record"
+            app:destination="@id/recordMealFragment" />
+        <action android:id="@+id/action_detail_to_mealDetail"
+            app:destination="@id/mealDetailFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/recordMealFragment"
+        android:name="com.example.yorkdlc.ui.meal.RecordMealFragment"
+        android:label="@string/record_meal">
+        <argument android:name="restaurantId"
+            app:argType="long" />
+        <action android:id="@+id/action_record_to_confirmation"
+            app:destination="@id/mealConfirmationFragment"
+            app:popUpTo="@id/recordMealFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment android:id="@+id/mealConfirmationFragment"
+        android:name="com.example.yorkdlc.ui.meal.MealConfirmationFragment"
+        android:label="@string/meal_confirmed">
+        <argument android:name="mealId"
+            app:argType="long" />
+        <action android:id="@+id/action_confirmation_to_restaurants"
+            app:destination="@id/restaurantListFragment"
+            app:popUpTo="@id/restaurantListFragment"
+            app:popUpToInclusive="true" />
+        <action android:id="@+id/action_confirmation_to_myMeals"
+            app:destination="@id/myMealsFragment"
+            app:popUpTo="@id/restaurantListFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Main: My Meals -->
+    <fragment android:id="@+id/myMealsFragment"
+        android:name="com.example.yorkdlc.ui.meal.MyMealsFragment"
+        android:label="@string/my_meals">
+        <action android:id="@+id/action_myMeals_to_detail"
+            app:destination="@id/mealDetailFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/mealDetailFragment"
+        android:name="com.example.yorkdlc.ui.meal.MealDetailFragment"
+        android:label="Meal Detail">
+        <argument android:name="mealId"
+            app:argType="long" />
+    </fragment>
+
+    <!-- Main: Profile -->
+    <fragment android:id="@+id/profileFragment"
+        android:name="com.example.yorkdlc.ui.profile.ProfileFragment"
+        android:label="@string/profile">
+        <action android:id="@+id/action_profile_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/restaurantListFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>

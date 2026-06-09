@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/restaurantListFragment"
+        android:title="@string/restaurants"
+        android:icon="@android:drawable/ic_menu_myplaces" />
+    <item android:id="@+id/myMealsFragment"
+        android:title="@string/my_meals"
+        android:icon="@android:drawable/ic_menu_recent_history" />
+    <item android:id="@+id/profileFragment"
+        android:title="@string/profile"
+        android:icon="@android:drawable/ic_menu_myplaces" />
+</menu>
